@@ -1,0 +1,7 @@
+.venv/
+.vscode/
+concepts/
+tools/
+tests/
+text/
+.env*

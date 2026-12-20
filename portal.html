@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>StableCore | Stable SMP Portal</title>
+<link rel="icon" href="/assets/icons/favicon.ico">
+<link rel="stylesheet" href="/styles/portal.css">
+<link rel="stylesheet" href="/styles/dashboard.css">
+<link rel="stylesheet" href="/styles/studio.css">
+</head>
+<body class="sc-body sc-dashboard">
+<a class="sc-skip" href="#content">Skip to workspace</a>
+<div id="login-shell" class="sc-login-shell">
+  <a class="sc-back" href="/#home">← Back to Stable SMP</a>
+  <section id="login" class="sc-login" hidden>
+    <img class="sc-login-logo" src="/assets/brand/logo.png" alt="Stable SMP">
+    <h1>Welcome to StableCore</h1>
+    <p>Sign in with Discord to access your Minecraft profile, tickets and authorized staff tools.</p>
+    <a class="sc-primary sc-login-button" href="/api/portal?action=login">Continue with Discord <span aria-hidden="true">↗</span></a>
+    <p class="sc-muted">Your Discord account is your Stable SMP identity.</p>
+  </section>
+  <p id="login-status" role="status" aria-live="polite">Checking your session…</p>
+</div>
+<div id="app" class="sc-layout" hidden>
+  <aside class="sc-sidebar" id="sidebar">
+    <a href="/#home" class="sc-brand"><img src="/assets/brand/logo.png" alt="Stable SMP"><span>Stable<span>Core</span><small>PLAYER & STAFF PORTAL</small></span></a>
+    <div class="sc-guild" id="guild"></div>
+    <label class="sc-search-label" for="nav-search">Search sections</label>
+    <input id="nav-search" type="search" placeholder="Find a section…" autocomplete="off">
+    <nav class="sc-nav" aria-label="Portal sections">
+      <div class="sc-nav-group"><span>Workspace</span>
+        <button data-view="dashboard" hidden><img src="/assets/dashboard/core_info.png" alt="">Overview</button>
+        <button data-view="workspaceSearch"><img src="/assets/dashboard/core_help.png" alt="">Global search</button>
+        <button data-view="profile"><img src="/assets/dashboard/members_info.png" alt="">My profile</button>
+        <button data-view="tickets"><img src="/assets/dashboard/tickets.png" alt="">Support tickets</button>
+        <button data-view="feedback"><img src="/assets/dashboard/core_help.png" alt="">Community feedback</button>
+      </div>
+      <div class="sc-nav-group" id="staff-nav" hidden><span>Management</span>
+        <button data-view="automation" hidden><img src="/assets/dashboard/automation.png" alt="">Automations</button>
+        <button data-view="embedStudio" hidden><img src="/assets/dashboard/embeds_editor.png" alt="">Embed Studio</button>
+        <button data-view="ticketSettings" hidden><img src="/assets/dashboard/tickets_manage.png" alt="">Ticket settings</button>
+        <button data-view="ticketMetrics" hidden><img src="/assets/dashboard/tickets_claim.png" alt="">Ticket analytics</button>
+        <button data-view="staff" hidden><img src="/assets/dashboard/staff.png" alt="">Staff activity</button>
+        <button data-view="externalModeration" hidden><img src="/assets/dashboard/minecraft_punishments.png" alt="">External moderation</button>
+        <button data-view="players" hidden><img src="/assets/dashboard/minecraft_player.png" alt="">Player directory</button>
+        <button data-view="inspector" hidden><img src="/assets/dashboard/minecraft_player.png" alt="">Live player inspector</button>
+        <button data-view="staffManagement" hidden><img src="/assets/dashboard/staff_movement.png" alt="">Staff management</button>
+        <button data-view="gameReports" hidden><img src="/assets/dashboard/minecraft_reports.png" alt="">Minecraft reports</button>
+        <button data-view="discordCases" hidden><img src="/assets/dashboard/moderation_cases.png" alt="">Discord moderation</button>
+        <button data-view="modules" hidden><img src="/assets/dashboard/core_module.png" alt="">Feature management</button>
+        <button data-view="config" hidden><img src="/assets/dashboard/core_config.png" alt="">Bot settings</button>
+        <button data-view="commands" hidden><img src="/assets/dashboard/core_help.png" alt="">Command settings</button>
+        <button data-view="servers" hidden><img src="/assets/dashboard/minecraft_registry.png" alt="">Minecraft servers</button>
+        <button data-view="whitelist" hidden><img src="/assets/dashboard/whitelist_manage.png" alt="">Whitelist</button>
+        <button data-view="logRouting" hidden><img src="/assets/dashboard/core_logs.png" alt="">Log routing</button>
+        <button data-view="systemHealth" hidden><img src="/assets/dashboard/core_info.png" alt="">System health</button>
+        <button data-view="permissions" hidden><img src="/assets/dashboard/core_perms.png" alt="">Permission editor</button>
+        <button data-view="logs" hidden><img src="/assets/dashboard/core_logs.png" alt="">Feature logs</button>
+      </div>
+    </nav>
+    <p id="nav-empty" class="sc-muted" hidden>No matching sections.</p>
+    <div class="sc-sidebar-bottom"><a href="/#home">← Public website</a><div id="identity" class="sc-identity"></div><button id="logout" type="button">Sign out</button></div>
+  </aside>
+  <main class="sc-workspace">
+    <header class="sc-toolbar"><button id="nav-toggle" aria-controls="sidebar" aria-expanded="false" type="button">☰ Sections</button><div class="sc-breadcrumb">StableCore <span>/</span> <strong id="crumb">Profile</strong></div><span id="access-level" class="sc-pill"></span></header>
+    <p id="notice" role="status" aria-live="polite" hidden></p>
+    <section id="content" class="sc-content" tabindex="-1" aria-live="polite"></section>
+  </main>
+</div>
+<noscript>Enable JavaScript to use the StableCore portal.</noscript>
+<script src="/scripts/portal-management.js" defer></script>
+<script src="/scripts/portal-operations.js" defer></script>
+<script src="/scripts/portal-ticket-admin.js" defer></script>
+<script src="/scripts/portal-studio.js" defer></script>
+<script src="/scripts/portal-automation.js" defer></script>
+<script src="/scripts/portal.js" defer></script>
+</body>
+</html>

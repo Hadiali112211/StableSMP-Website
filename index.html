@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="/assets/icons/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/favicon-48.png"><link rel="icon" type="image/png" sizes="192x192" href="/assets/icons/favicon-192.png"><link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+<script src="/scripts/img-fallback.js"></script>
+<script src="/scripts/legacy/01-inline.js"></script>
+<title>Stable SMP</title>
+<meta name="theme-color" content="#152030"><meta property="og:type" content="website"><meta property="og:site_name" content="Stable SMP"><meta property="og:title" content="StableSmp | Semi Private"><meta name="twitter:title" content="StableSmp | Semi Private"><meta property="og:image:type" content="image/png"><meta property="og:image:alt" content="Stable SMP"><meta property="og:description" content="Concept × Stats × Events × Weapons&#10;&#10;IP — play.stablesmp.fun"><meta name="twitter:description" content="Concept × Stats × Events × Weapons&#10;&#10;IP — play.stablesmp.fun"><meta property="og:url" content="https://stable-smp.vercel.app/"><meta property="og:image" content="https://stable-smp.vercel.app/assets/social/og-wide.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="500"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://stable-smp.vercel.app/assets/social/og-wide.png"><meta name="color-scheme" content="dark">
+<meta name="description" content="Rules, kit rules, ranks, charms and custom recipes for the Stable Minecraft server.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Onest:wght@400;500;600&family=Unbounded:wght@500;600;700&family=Playfair+Display:ital,wght@1,700;1,800&display=swap" rel="stylesheet">
+
+
+<script src="/scripts/data/infuse.js"></script><script src="/scripts/data/strength.js"></script><script src="/scripts/data/cards.js"></script><script src="/scripts/data/weapons.js"></script><script src="/scripts/legacy/02-inline.js"></script><script src="/scripts/legacy/03-inline.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" href="/styles/base.css">
+<link rel="stylesheet" href="/styles/theme.css">
+<link rel="stylesheet" href="/styles/portal.css">
+</head>
+<body><a class="skip" href="#main">Skip to content</a>
+<script src="/scripts/legacy/04-inline.js"></script>
+<div class="rq-bgart" aria-hidden="true"></div>
+<div class="ice-snow idle" aria-hidden="true"><div class="sw"><div class="sf a"></div><div class="sf b"></div></div></div>
+<div class="star-fall" aria-hidden="true"><div class="sw"><div class="sf a"></div><div class="sf b"></div></div></div>
+<div class="stars" aria-hidden="true"></div>
+<button type="button" class="back-to-top" id="backToTop" aria-label="Back to top" hidden>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+
+<!-- Top bar: every screen (same as index 2) -->
+<header class="nav" id="nav">
+  <a class="brand" href="#home" aria-label="Stable home"><img data-m="logo" src="/assets/brand/logo.png" width="239" height="88" alt="" ></a>
+  <nav class="nav-links" id="navlinks" aria-label="Main" data-nav><a href="#home" data-page="home">Home</a><a href="#rules" data-page="rules">Rules</a><a href="#concept" data-page="concept">Concept</a><a href="#cards" data-page="cards">Cards</a><a href="#weapons" data-page="weapons">Weapons</a><a href="#strength" data-page="strength">Strength</a><a href="#recipes" data-page="recipes">Recipes</a><a href="#leaderboard" data-page="leaderboard" data-lb hidden>Activity</a><a href="#announcements" data-page="announcements">Announcements</a></nav>
+  <div class="nav-tools"><a class="btn ghost sm" href="/portal.html">Player Portal</a>
+    <button type="button" class="nav-icon-btn" id="themetoggle" aria-label="Switch theme" title="Switch theme">
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+    </button>
+  </div>
+  <a class="btn primary sm nav-cta" href="https://discord.gg/rTxhsaezTA" target="_blank" rel="noopener" aria-label="Join the Discord" title="Join the Discord"><i class="dc-ico" aria-hidden="true"></i></a>
+  <button class="nav-toggle" id="navtoggle" aria-expanded="false" aria-controls="navlinks" aria-label="Menu"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span></button>
+</header>
+
+<!-- Sidebar: desktop + Home page only. Links scroll to Home sections. -->
+<aside class="rq-rail" id="rqRail" aria-label="Home sections">
+  <a class="rq-rbrand" href="#home" aria-label="Stable home"><img data-m="logo" src="/assets/brand/logo.png" width="239" height="88" alt=""></a>
+  <nav class="rq-rnav" id="rqRnav">
+    <a href="#home" data-scroll="hero">Home</a>
+    <a href="#home" data-scroll="hx-info">About</a>
+    <a href="#home" data-scroll="hx-explore">Explore</a>
+    <a href="#home" data-scroll="hx-rules">Rules</a>
+    <i class="rq-sep" aria-hidden="true"></i>
+    <a href="#home" data-scroll="hx-concept">Concept</a>
+    <a href="#home" data-scroll="hx-videos" id="rqVideosLink" hidden>Uploads</a>
+  </nav>
+  <!-- Socials: set href and remove "hidden" to show a tile. Discord is already live. -->
+  <div class="rq-tiles">
+    <a class="rq-tile" href="" target="_blank" rel="noopener" aria-label="Twitch" data-tip="Twitch" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h15v10.5L15.5 18H12l-3 3v-3H5z"/><path d="M15 8v3.5M11 8v3.5"/></svg></a>
+    <a class="rq-tile" href="" target="_blank" rel="noopener" aria-label="YouTube" data-tip="YouTube" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3.5"/><path d="m10.5 9.8 3.8 2.2-3.8 2.2z"/></svg></a>
+    <a class="rq-tile" href="" target="_blank" rel="noopener" aria-label="X" data-tip="X" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20"/></svg></a>
+    <a class="rq-tile" href="https://discord.gg/rTxhsaezTA" target="_blank" rel="noopener" aria-label="Discord" data-tip="Discord"><i class="dc-ico" aria-hidden="true"></i></a>
+    <a class="rq-tile" href="" target="_blank" rel="noopener" aria-label="Instagram" data-tip="Instagram" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><path d="M16.8 7.2v.1"/></svg></a>
+  </div>
+</aside>
+
+<main id="main" tabindex="-1">
+<!-- HOME -->
+<section class="page" id="page-home">
+  <div class="hx">
+
+    <section class="hx-hero" id="hero" aria-labelledby="hx-title">
+      <div class="hx-hero-img" aria-hidden="true"></div>
+      <div class="hx-clouds" aria-hidden="true"></div>
+      <div class="hx-fx" aria-hidden="true"><i class="fx-fog a"></i><i class="fx-fog b"></i><i class="fx-rays"></i><i class="fx-glow"></i><div class="fx-stars"></div><div class="fx-parts"></div></div>
+      <div class="hx-copy">
+        <button type="button" class="logo-btn hx-logo" id="logo-ip" aria-haspopup="dialog" aria-controls="ip-modal" title="Show the server IP"><img data-m="logo" src="/assets/brand/logo.png" width="239" height="88" alt="Stable"></button>
+        <h1 class="hx-title" id="hx-title">Competitive SMP,<span class="hx-accent"> forged in ice.</span></h1>
+        <p class="hx-lede">A semi-private, whitelisted SMP for 60&ndash;70 players. Potion abilities, ranked combat and rare maces found in Trial Chambers.</p>
+        <div class="hx-cta">
+          <button type="button" class="btn primary" id="hero-play" aria-haspopup="dialog" aria-controls="ip-modal">Play now</button>
+          <a class="btn ghost" href="#rules">Read the rules</a>
+        </div>
+        <div class="hx-stats"><div><b>30</b><span>Ranks</span></div><div><b>13</b><span>Effects</span></div><div><b id="stat-recipes">14</b><span>Recipes</span></div></div>
+      </div>
+      <figure class="hx-shot"><img src="/assets/brand/featured.jpg" width="1200" height="675" alt="A lantern-lit build on the Stable SMP world at night" loading="eager"></figure>
+    </section>
+
+    <section class="hx-sec" id="hx-info" aria-labelledby="hx-info-h">
+      <div class="hx-sec-head"><h2 class="hx-h" id="hx-info-h">Server information</h2><p class="hx-sub">Everything you need before you join.</p></div>
+      <div class="hx-grid">
+        <article class="hx-tile hx-status" id="srv-card">
+          <i class="hx-tile-art art-a9" aria-hidden="true"></i>
+          <div class="hx-st-top"><span class="hx-dot" id="srv-dot" aria-hidden="true"></span><img class="hx-st-icon" id="srv-icon" alt="" hidden><div class="hx-st-txt"><span class="hx-k">Server status</span><strong class="hx-st-motd" id="srv-motd" aria-live="polite">Checking server status&hellip;</strong></div><span class="hx-pcr" id="srv-pc" title="Players online"><i aria-hidden="true"></i><b id="srv-pcount">&mdash;/100</b></span></div>
+          <div class="hx-k hx-ipk">Server IPs</div>
+          <div class="hx-ips">
+            <div class="hx-ipr"><button type="button" class="hx-ip" id="srv-ip-copy" title="Click to copy IP"><code data-ip></code><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="11" rx="2.5"/><path d="M15.5 8.5V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7.5a2 2 0 0 0 2 2h2.5"/></svg></button></div>
+            <div class="hx-ipr"><button type="button" class="hx-ip" id="srv-ip-copy2" title="Click to copy IP"><code data-ip2></code><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="11" rx="2.5"/><path d="M15.5 8.5V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v7.5a2 2 0 0 0 2 2h2.5"/></svg></button></div>
+</div>
+        </article>
+        <article class="hx-tile hx-type">
+          <i class="hx-tile-art art-a3" aria-hidden="true"></i>
+          <span class="hx-tico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.500" r="3.200"/><path d="M3 20c.4-3.500 3-5.500 6-5.500s5.600 2 6 5.500"/><path d="M16 5.500a3 3 0 0 1 0 6M17.500 14.800c2 .6 3.200 2.400 3.500 5.200"/></svg></span>
+          <span class="hx-k">Type</span>
+          <strong class="hx-v hx-v-long">Semi-private SMP with whitelist and approximately 60&ndash;70 players for a competitive experience.</strong>
+        </article>
+        <article class="hx-tile"><span class="hx-tico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.400-6.500 11-6.500 11z"/><circle cx="12" cy="10" r="2.3"/></svg></span><span class="hx-k">Location</span><strong class="hx-v">UAE, Dubai</strong></article>
+        <article class="hx-tile"><span class="hx-tico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M8 4v16M16 4v16M4 8h16M4 16h16" opacity=".35"/></svg></span><span class="hx-k">Worldborder</span><strong class="hx-v">15k-15k</strong></article>
+        <article class="hx-tile"><span class="hx-tico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 12.500 9 5 9-5M3 16.500l9 5 9-5" opacity=".7"/></svg></span><span class="hx-k">Concept</span><strong class="hx-v">Stable SMP Concept</strong></article>
+        <article class="hx-tile"><span class="hx-tico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.500 9.500 5 19"/><path d="m4 20 1.500-3.500L8 19z"/><circle cx="16" cy="8" r="4"/></svg></span><span class="hx-k">Mace</span><strong class="hx-v">Maces are rare — almost every Trial Chamber does not work</strong></article>
+      </div>
+      <div class="hx-notes">
+        <aside class="hx-note"><i class="hx-tile-art art-a2" aria-hidden="true"></i><span class="hx-tico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.500M12 7.700v.1"/></svg></span><p>Server will be hosted in Dubai, UAE. Make sure to read all the rules, they are long but are in detail so read that too.</p></aside>
+        <aside class="hx-note"><i class="hx-tile-art art-a11" aria-hidden="true"></i><span class="hx-tico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.500" width="18" height="15" rx="3"/><path d="m7.500 10 3 2.500-3 2.500M13 15h4"/></svg></span><p>Rules &amp; custom recipes can be accessed by <code>/rules</code> &amp; <code>/recipes</code> in game. However, they are also uploaded on their channels. There is also a dialog box by which you can see rules in the game itself.</p></aside>
+      </div>
+    </section>
+
+    <section class="rqc hx-sec" data-start="1" id="hx-explore" aria-labelledby="hx-explore-h" data-autoplay="6500">
+  <div class="rqc-head"><div><h2 class="hx-h" id="hx-explore-h">Explore Stable</h2><p class="hx-sub">Everything on Stable, grouped by topic.</p></div>
+    <div class="rqc-ctrl"><button type="button" class="rqc-btn rqc-prev" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.500 5.500-6.500 6.500 6.500 6.500"/></svg></button><button type="button" class="rqc-btn rqc-next" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.500 5.500 6.500 6.500-6.500 6.500"/></svg></button></div></div>
+  <div class="rqc-vp" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Explore Stable"><ul class="rqc-track"><li class="rqc-slide"><a class="cd" href="#rules"><i class="cd-art art-a6" aria-hidden="true"></i><span class="cd-ico"><img class="px-ic" src="/assets/icons/px/a09.png" alt="" draggable="false"></span><span class="cd-body"><span class="cd-title">Rules</span><span class="cd-text">Conduct, combat, teams and punishments, plus the kit rules.</span></span><span class="cd-go">Open<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></li>
+<li class="rqc-slide"><a class="cd" href="#concept"><i class="cd-art art-a4" aria-hidden="true"></i><span class="cd-ico"><img class="px-ic" src="/assets/icons/px/c21.png" alt="" draggable="false"></span><span class="cd-body"><span class="cd-title">Features</span><span class="cd-text">Potion abilities, custom effects and the crafting system.</span></span><span class="cd-go">Open<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></li>
+<li class="rqc-slide"><a class="cd" href="#announcements"><i class="cd-art art-a8" aria-hidden="true"></i><span class="cd-ico"><img class="px-ic" src="/assets/icons/px/a29.png" alt="" draggable="false"></span><span class="cd-body"><span class="cd-title">Events</span><span class="cd-text">Official announcements and upcoming events from the staff.</span></span><span class="cd-go">Open<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></li>
+<li class="rqc-slide"><a class="cd" href="#home" data-goto="hx-info"><i class="cd-art art-a9" aria-hidden="true"></i><span class="cd-ico"><img class="px-ic" src="/assets/icons/px/c12.png" alt="" draggable="false"></span><span class="cd-body"><span class="cd-title">Information</span><span class="cd-text">Server status, IPs, version and what to know before joining.</span></span><span class="cd-go">Open<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></li>
+<li class="rqc-slide"><a class="cd" href="#home" data-goto="hx-concept"><i class="cd-art art-a12" aria-hidden="true"></i><span class="cd-ico"><img class="px-ic" src="/assets/icons/px/c18.png" alt="" draggable="false"></span><span class="cd-body"><span class="cd-title">Game modes</span><span class="cd-text">Infuse, Strength, and more.</span></span><span class="cd-go">Open<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></li>
+<li class="rqc-slide" data-lb hidden><a class="cd" href="#leaderboard"><i class="cd-art art-a7" aria-hidden="true"></i><span class="cd-ico"><img class="px-ic" src="/assets/icons/px/a12.png" alt="" draggable="false"></span><span class="cd-body"><span class="cd-title">Leaderboard</span><span class="cd-text">Top players, who is online and recent fights.</span></span><span class="cd-go">Open<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></li>
+<li class="rqc-slide"><a class="cd" href="#recipes"><i class="cd-art art-a5" aria-hidden="true"></i><span class="cd-ico"><img class="px-ic" src="/assets/icons/px/b24.png" alt="" draggable="false"></span><span class="cd-body"><span class="cd-title">Recipes</span><span class="cd-text">Every custom crafting recipe on the server.</span></span><span class="cd-go">Open<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></li>
+<li class="rqc-slide"><a class="cd" href="https://discord.gg/rTxhsaezTA" target="_blank" rel="noopener"><i class="cd-art art-a1" aria-hidden="true"></i><span class="cd-ico"><img class="px-ic" src="/assets/icons/px/c10.png" alt="" draggable="false"></span><span class="cd-body"><span class="cd-title">Community</span><span class="cd-text">Support tickets, appeals and live announcements on Discord.</span></span><span class="cd-go">Open<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></li>
+</ul></div>
+  <div class="rqc-dots" role="group" aria-label="Choose a card"></div>
+</section>
+
+    <section class="rqc hx-sec" data-start="1" id="hx-rules" aria-labelledby="hx-rules-h" data-autoplay="6500">
+  <div class="rqc-head"><div><h2 class="hx-h" id="hx-rules-h">Rules at a glance</h2><p class="hx-sub">Pick a category to jump to that part of the rules.</p></div>
+    <div class="rqc-ctrl"><button type="button" class="rqc-btn rqc-prev" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.500 5.500-6.500 6.500 6.500 6.500"/></svg></button><button type="button" class="rqc-btn rqc-next" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.500 5.500 6.500 6.500-6.500 6.500"/></svg></button></div></div>
+  <div class="rqc-vp" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Rules at a glance"><ul class="rqc-track"><li class="rqc-slide"><a class="cd cd-sm" href="#rules" data-goto="s1"><i class="cd-art art-a3" aria-hidden="true"></i><span class="cd-ico"><img class="px-ic" src="/assets/icons/px/c23.png" alt="" draggable="false"></span><span class="cd-body"><span class="cd-title">General conduct</span><span class="cd-text">Respect, no spam or self-promo, and how to behave in Discord and in game.</span></span><span class="cd-go">Read<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></li><li class="rqc-slide"><a class="cd cd-sm" href="#rules" data-goto="s2"><i class="cd-art art-a14" aria-hidden="true"></i><span class="cd-ico"><img class="px-ic" src="/assets/icons/px/a04.png" alt="" draggable="false"></span><span class="cd-body"><span class="cd-title">Combat &amp; PvP</span><span class="cd-text">The 1-minute combat timer, combat logging and the items banned in a fight.</span></span><span class="cd-go">Read<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></li><li class="rqc-slide"><a class="cd cd-sm" href="#rules" data-goto="s3"><i class="cd-art art-a5" aria-hidden="true"></i><span class="cd-ico"><img class="px-ic" src="/assets/icons/px/c29.png" alt="" draggable="false"></span><span class="cd-body"><span class="cd-title">Cheats &amp; Exploits</span><span class="cd-text">No hacked clients, duping or banned mods. Replay is allowed when used fairly.</span></span><span class="cd-go">Read<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></li><li class="rqc-slide"><a class="cd cd-sm" href="#rules" data-goto="s4"><i class="cd-art art-a8" aria-hidden="true"></i><span class="cd-ico"><img class="px-ic" src="/assets/icons/px/b09.png" alt="" draggable="false"></span><span class="cd-body"><span class="cd-title">World &amp; Gameplay</span><span class="cd-text">The End stays closed until the End War event. No loophole abuse.</span></span><span class="cd-go">Read<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></li><li class="rqc-slide"><a class="cd cd-sm" href="#rules" data-goto="s5"><i class="cd-art art-a1" aria-hidden="true"></i><span class="cd-ico"><img class="px-ic" src="/assets/icons/px/c26.png" alt="" draggable="false"></span><span class="cd-body"><span class="cd-title">Spawn rules</span><span class="cd-text">No PvP, ambushes or griefing at spawn. Strictly enforced.</span></span><span class="cd-go">Read<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></li><li class="rqc-slide"><a class="cd cd-sm" href="#rules" data-goto="s6"><i class="cd-art art-a2" aria-hidden="true"></i><span class="cd-ico"><img class="px-ic" src="/assets/icons/px/a01.png" alt="" draggable="false"></span><span class="cd-body"><span class="cd-title">Player safety</span><span class="cd-text">30-minute new-player protection and naked-player protection near spawn.</span></span><span class="cd-go">Read<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></li><li class="rqc-slide"><a class="cd cd-sm" href="#rules" data-goto="s7"><i class="cd-art art-a10" aria-hidden="true"></i><span class="cd-ico"><img class="px-ic" src="/assets/icons/px/a36.png" alt="" draggable="false"></span><span class="cd-body"><span class="cd-title">Teams &amp; alliances</span><span class="cd-text">Up to 10 per team, registered teams only, and limits on temporary alliances.</span></span><span class="cd-go">Read<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></li><li class="rqc-slide"><a class="cd cd-sm" href="#rules" data-goto="s8"><i class="cd-art art-a11" aria-hidden="true"></i><span class="cd-ico"><img class="px-ic" src="/assets/icons/px/c22.png" alt="" draggable="false"></span><span class="cd-body"><span class="cd-title">Accounts &amp; IOUs</span><span class="cd-text">IOUs need physical proof and are invalid with allies or temporary teammates.</span></span><span class="cd-go">Read<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></li><li class="rqc-slide"><a class="cd cd-sm" href="#rules" data-goto="s9"><i class="cd-art art-a12" aria-hidden="true"></i><span class="cd-ico"><img class="px-ic" src="/assets/icons/px/c25.png" alt="" draggable="false"></span><span class="cd-body"><span class="cd-title">Replay requirement</span><span class="cd-text">Replay Mod must be on at all times. No replay, no valid proof.</span></span><span class="cd-go">Read<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></li><li class="rqc-slide"><a class="cd cd-sm" href="#rules" data-goto="s10"><i class="cd-art art-a6" aria-hidden="true"></i><span class="cd-ico"><img class="px-ic" src="/assets/icons/px/c28.png" alt="" draggable="false"></span><span class="cd-body"><span class="cd-title">Reports &amp; punishment</span><span class="cd-text">Report rule breaks to the owner or an admin and help choose the punishment.</span></span><span class="cd-go">Read<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></li><li class="rqc-slide"><a class="cd cd-sm" href="#rules" data-goto="s11"><i class="cd-art art-a7" aria-hidden="true"></i><span class="cd-ico"><img class="px-ic" src="/assets/icons/px/a27.png" alt="" draggable="false"></span><span class="cd-body"><span class="cd-title">Enforcement</span><span class="cd-text">Warnings, strikes, mutes, kicks, bans and how to appeal.</span></span><span class="cd-go">Read<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></li><li class="rqc-slide"><a class="cd cd-sm" href="#rules" data-goto="k1" data-rules-tab="kit"><i class="cd-art art-a13" aria-hidden="true"></i><span class="cd-ico"><img class="px-ic" src="/assets/icons/px/c19.png" alt="" draggable="false"></span><span class="cd-body"><span class="cd-title">Kit rules</span><span class="cd-text">Allowed and banned enchantments, potions, items and strategies.</span></span><span class="cd-go">Read<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></li></ul></div>
+  <div class="rqc-dots" role="group" aria-label="Choose a card"></div>
+</section>
+
+    <section class="rqc hx-sec" data-start="1" id="hx-concept" aria-labelledby="hx-concept-h" data-autoplay="6500">
+  <div class="rqc-head"><div><h2 class="hx-h" id="hx-concept-h">Concept</h2><p class="hx-sub">Concept details for Stable SMP.</p></div>
+    <div class="rqc-ctrl"><button type="button" class="rqc-btn rqc-prev" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.500 5.500-6.500 6.500 6.500 6.500"/></svg></button><button type="button" class="rqc-btn rqc-next" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.500 5.500 6.500 6.500-6.500 6.500"/></svg></button></div></div>
+  <div class="rqc-vp" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Concept"><ul class="rqc-track"><li class="rqc-slide"><a class="cd" href="#concept"><i class="cd-art art-a4" aria-hidden="true"></i><span class="cd-ico"><img class="px-ic" src="/assets/icons/px/c17.png" alt="" draggable="false"></span><img class="cd-logo" data-copy-src="cc-logo-infuse" alt="Infuse SMP S3 logo"><span class="cd-body"><span class="cd-title">Infuse SMP S3</span><span class="cd-text">Season 3 of Infuse SMP — competitive survival with Potion abilities and custom recipes.</span></span><span class="cd-go">Explore<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></li>
+<li class="rqc-slide"><a class="cd" href="#strength" ><i class="cd-art art-a6" aria-hidden="true"></i><span class="cd-ico"><img class="px-ic" src="/assets/icons/px/c35.png" alt="" draggable="false"></span><span class="cd-body"><span class="cd-title">Strength</span><span class="cd-text">Nine weapons, ultimates and custom recipes built around your strength score.</span></span><span class="cd-go">Open<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></li>
+<li class="rqc-slide"><a class="cd" href="#cards"><i class="cd-art art-a5" aria-hidden="true"></i><span class="cd-ico"><img class="px-ic" src="/assets/icons/px/a07.png" alt="" draggable="false"></span><span class="cd-body"><span class="cd-title">Card SMP</span><span class="cd-text">19 cards, rituals and recipes. Pick your powers and see how to craft them.</span></span><span class="cd-go">Open<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></li>
+<li class="rqc-slide"><a class="cd" href="#weapons"><i class="cd-art art-a5" aria-hidden="true"></i><span class="cd-ico"><img class="px-ic" src="/assets/icons/px/c15.png" alt="" draggable="false"></span><span class="cd-body"><span class="cd-title">Weapons</span><span class="cd-text">32 custom weapons with real 3D previews. See their powers and how to win them.</span></span><span class="cd-go">Open<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></li>
+<li class="rqc-slide" hidden><a class="cd" href="#home" data-goto="elo-about"><i class="cd-art art-a14" aria-hidden="true"></i><span class="cd-ico"><img class="px-ic" src="/assets/icons/px/b37.png" alt="" draggable="false"></span><span class="cd-body"><span class="cd-title">Elo ratings</span><span class="cd-text">Win fights to climb. Beating a higher-rated player is worth more than beating a lower one.</span></span><span class="cd-go">See the ladder<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span></a></li></ul></div>
+  <div class="rqc-dots" role="group" aria-label="Choose a card"></div>
+</section>
+
+    <section class="hx-sec" id="hx-videos" aria-labelledby="hx-videos-h" hidden>
+      <div class="vd-head"><div><h2 class="hx-h" id="hx-videos-h">Watch Stable SMP</h2><p class="hx-sub">Videos and highlights from the server.</p></div></div>
+      <ul class="vd-grid"></ul>
+    </section>
+
+    <a class="hx-discord" href="https://discord.gg/rTxhsaezTA" target="_blank" rel="noopener">
+      <i class="hx-tile-art art-a1" aria-hidden="true"></i>
+      <div><h2 class="hx-h">Discord</h2><p>Report rule breaks, open a support ticket, appeal a punishment or catch the latest announcements.</p></div>
+      <span class="btn primary">Join the Discord</span>
+    </a>
+
+
+  </div>
+</section>
+
+<!-- RULES -->
+<section class="page" id="page-rules">
+  <div class="docwrap" style="margin-top:0">
+    <header class="phead glass">
+      <div class="phead-copy"><h1>Server rules</h1><p class="lede">The baseline expectations for everyone in Stable. Breaking these gets you muted, kicked, or banned depending on severity — staff have final say.</p></div>
+      
+    </header>
+    <div class="lb-bar">
+      <div class="lb-tabs" role="tablist" aria-label="Rules view">
+        <button type="button" class="lb-tab" role="tab" id="rules-tab-rules" aria-controls="rules-pane-rules" aria-selected="true" data-title="Server rules" data-lede="The baseline expectations for everyone in Stable. Breaking these gets you muted, kicked, or banned depending on severity — staff have final say."><img class="lb-tab-ico" src="/assets/img/embedded-4198d389.webp" alt="">Rules</button>
+        <button type="button" class="lb-tab" role="tab" id="rules-tab-kit" aria-controls="rules-pane-kit" aria-selected="false" data-title="Kit rules" data-lede="How kits work on Stable — what you can claim, how often, and what happens if you abuse them."><img class="lb-tab-ico" src="/assets/img/embedded-5b23804b.webp" alt="">Kit rules</button>
+      </div>
+    </div>
+    <div class="rule-search glass">
+      <svg class="rs-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      <input type="search" class="rule-search-input" placeholder="Search these rules…" aria-label="Search rules" autocomplete="off">
+      <span class="rs-count"></span>
+    </div>
+    <div class="doc" id="rules-pane-rules" style="margin-top:34px">
+      <nav class="toc glass" aria-label="On this page"></nav>
+      <div class="docbody">
+<div class="rl-glance" aria-label="Key rules at a glance"><div><b>1 min</b><span>Combat timer</span></div><div><b>12</b><span>Max team size</span></div><div><b>30 min</b><span>New player protection</span></div><div><b>ON</b><span>Replay Mod, always</span></div></div>
+<h2 class="grp">Discord and general</h2>
+<section class="rsec glass" id="s1"><h2 class="section-title"><img class="rl-ico px-ic" src="/assets/icons/px/c23.png" alt="" draggable="false">General conduct</h2>
+      <ol class="rule-list">
+        <li><strong>Be respectful.</strong> No harassment, hate speech, or targeted insults — in text, voice, or DMs between members while representing the server.</li>
+        <li><strong>No spam or self-promo.</strong> Don't flood channels, mass-mention people, or advertise other servers/content without staff approval.</li>
+        <li><strong>Keep it SFW.</strong> No NSFW content, links, or usernames/profile pictures anywhere in the server.</li>
+        <li><strong>Use the right channel.</strong> Keep discussion on-topic — general chat for chat, support channels for help requests, etc.</li>
+        <li><strong>No cheating or exploits.</strong> X-ray, hacked clients, duplication glitches, and known bugs are bannable. Report bugs to staff instead of abusing them.</li>
+        <li><strong>Listen to staff.</strong> Moderator and admin decisions are final in the moment — appeal through the proper channel if you disagree.</li>
+      </ol></section>
+<h2 class="grp">In-game rules</h2>
+<section class="rsec glass" id="s2"><h2 class="section-title"><img class="rl-ico px-ic" src="/assets/icons/px/a04.png" alt="" draggable="false">Combat &amp; PvP</h2>
+      <ol class="rule-list">
+        <li><strong>No combat logging.</strong> This includes vision logging and chase logging. Combat timer is 1 minute.</li>
+        <li><strong>No Elytra in combat or vision.</strong></li>
+        <li><strong>Banned in combat:</strong> End Crystals, Respawn Anchors, and bed bombing.</li>
+        <li><strong>TNT minecarts</strong> are allowed for traps and PvP, with a 3.5 hearts damage cap.</li>
+      </ol></section>
+<section class="rsec glass" id="s3"><h2 class="section-title"><img class="rl-ico px-ic" src="/assets/icons/px/c29.png" alt="" draggable="false">Cheats &amp; Exploits</h2>
+      <ol class="rule-list">
+        <li><strong>No duping, hacking, cheating, or glitch abuse.</strong></li>
+        <li><strong>No hacked clients, world maps, seed cracking,</strong> or similar tools.</li>
+        <li><strong>Minimap, Freecam, and FriendGuard mods are not allowed.</strong></li>
+        <li><strong>Replay is allowed</strong> but must not be used unfairly.</li>
+      </ol></section>
+<section class="rsec glass" id="s4"><h2 class="section-title"><img class="rl-ico px-ic" src="/assets/icons/px/b09.png" alt="" draggable="false">World &amp; Gameplay</h2>
+      <ol class="rule-list">
+        <li><strong>The End is closed</strong> until the End War event.</li>
+        <li><strong>Do not interfere in ongoing cases.</strong></li>
+        <li><strong>No loophole abuse.</strong></li>
+      </ol></section>
+<section class="rsec glass" id="s5"><h2 class="section-title"><img class="rl-ico px-ic" src="/assets/icons/px/c26.png" alt="" draggable="false">Spawn rules</h2>
+      <ol class="rule-list">
+        <li><strong>No PvP, ambushes, or griefing</strong> at spawn.</li>
+        <li><strong>Do not break or place unnecessary blocks</strong> at spawn.</li>
+        <li><strong>No FriendGuard.</strong></li>
+        <li><strong>No killing players at spawn who are building.</strong></li>
+        <li><strong>No fighting inside spawn.</strong> This will be strictly enforced.</li>
+        <li><strong>Do not run into spawn during a fight</strong> to save yourself. Doing so will result in punishment.</li>
+        <li><strong>Do not use /home or any teleport commands</strong> while within range of other players, or to escape a fight.</li>
+      </ol></section>
+<section class="rsec glass" id="s6"><h2 class="section-title"><img class="rl-ico px-ic" src="/assets/icons/px/a01.png" alt="" draggable="false">Player safety</h2>
+      <ol class="rule-list">
+        <li><strong>New players are protected</strong> for their first 30 minutes.</li>
+        <li><strong>Don't farm naked players</strong> at spawn.</li>
+      </ol>
+      <h3 class="sub-title">Naked player protection</h3>
+      <ol class="rule-list">
+        <li><strong>No killing naked players</strong> within a 200x200 area of spawn.</li>
+        <li>If the naked player <strong>steals your items or attacks you</strong>, you are permitted to kill them.</li>
+      </ol></section>
+<section class="rsec glass" id="s7"><h2 class="section-title"><img class="rl-ico px-ic" src="/assets/icons/px/a36.png" alt="" draggable="false">Teams &amp; alliances</h2>
+      <ol class="rule-list">
+        <li><strong>Maximum 12 players per team.</strong></li>
+        <li><strong>All teams must be registered.</strong></li>
+        <li><strong>No allied team is allowed.</strong></li>
+      </ol>
+      <h3 class="sub-title">Temporary alliances</h3>
+      <ol class="rule-list">
+        <li>Short-term teaming is allowed <strong>only to take down an overpowered player</strong> (example: a mace user).</li>
+        <li>These alliances <strong>must end immediately</strong> once the threat is gone.</li>
+        <li><strong>Permanent alliances are not allowed.</strong></li>
+        <li><strong>Base sharing</strong> with temporary allies is not allowed.</li>
+      </ol>
+      <h3 class="sub-title">Targeting &amp; fairness</h3>
+      <ol class="rule-list">
+        <li>Targeting one strong player first in a public fight (including at spawn) is allowed <strong>for balance purposes, not favoritism.</strong></li>
+        <li>Use basic logic and fair judgment during fights.</li>
+      </ol>
+      <h3 class="sub-title">Enforcement</h3>
+      <ol class="rule-list">
+        <li>Abusing the alliance rule to form long-term teams or gain an unfair advantage will result in punishment.</li>
+        <li><strong>Replay or recording is required as proof.</strong> Breaking these rules may result in punishment or removal from the server.</li>
+      </ol></section>
+<section class="rsec glass" id="s8"><h2 class="section-title"><img class="rl-ico px-ic" src="/assets/icons/px/c22.png" alt="" draggable="false">Accounts &amp; IOUs</h2>
+      <ol class="rule-list">
+        <li><strong>IOUs require physical proof only.</strong></li>
+        <li><strong>IOUs with allies or temporary teammates are invalid.</strong></li>
+      </ol></section>
+<section class="rsec glass" id="s9"><h2 class="section-title"><img class="rl-ico px-ic" src="/assets/icons/px/c25.png" alt="" draggable="false">Replay requirement</h2>
+      <ol class="rule-list">
+        <li><strong>Replay Mod must be ON at all times.</strong></li>
+        <li><strong>Replay must not be used unfairly.</strong></li>
+        <li><strong>No replay means no valid proof.</strong></li>
+      </ol>
+      <div class="callout">
+        <h3>Important</h3>
+        <p>Replay Mod is <strong>not</strong> valid hacking proof due to delay. The same applies to Flashback. Replay/Flashback <strong>is</strong> valid for showing combat logs, vision logs, and similar evidence.</p>
+      </div></section>
+<section class="rsec glass" id="s10"><h2 class="section-title"><img class="rl-ico px-ic" src="/assets/icons/px/c28.png" alt="" draggable="false">Reports &amp; punishment</h2>
+      <ol class="rule-list">
+        <li><strong>Rule breaks must be reported</strong> to the owner or an admin.</li>
+        <li><strong>The reporting player helps choose the punishment</strong> from options given by the owner.</li>
+      </ol></section>
+<h2 class="grp">Staff enforcement</h2>
+<section class="rsec glass" id="s11"><h2 class="section-title"><img class="rl-ico px-ic" src="/assets/icons/px/a27.png" alt="" draggable="false">Enforcement</h2>
+      <div class="card">
+        <h3>Warnings &amp; strikes</h3>
+        <p>Most first offenses get a warning. Repeated or severe violations escalate straight to a mute, kick, or ban at staff discretion.</p>
+      </div>
+      <div class="card">
+        <h3>Appeals</h3>
+        <p>Think a punishment was a mistake? Open a ticket in the support channel and a staff member will review it.</p>
+      </div></section>
+        <p class="note">Rules are subject to change — check back if you're unsure about something.</p>
+      </div>
+    </div>
+    <div class="doc" id="rules-pane-kit" style="margin-top:34px" hidden>
+      <nav class="toc glass" aria-label="On this page"></nav>
+      <div class="docbody">
+<div class="kx-hero"><div class="kx-hero-art"><img src="/assets/img/embedded-4a37e949.png" alt=""><img src="/assets/img/embedded-d8776879.png" alt=""><img src="/assets/img/embedded-ec02a6ec.png" alt=""></div><div class="kx-hero-t"><span class="kx-eyebrow">Stable SMP</span><h2>Kit rules at a glance</h2><p>Every enchant, potion, item and strategy that is allowed, limited or banned in kits.</p></div><div class="kx-stats"><span class="ok"><b>9</b>Allowed</span><span class="lim"><b>6</b>Limited</span><span class="no"><b>15</b>Banned</span></div></div>
+<div class="kr-legend" aria-label="Legend"><span class="kr-chip ok"><i>&#10003;</i>Allowed</span><span class="kr-chip lim"><i>&#9670;</i>Limited / restricted</span><span class="kr-chip no"><i>&#10005;</i>Banned</span></div>
+<section class="rsec glass kr-sec" id="k1"><div class="kr-head"><span class="kr-hslot"><img src="/assets/img/embedded-4a37e949.png" alt="" draggable="false"></span><div class="kr-ht"><h2 class="section-title">Enchantments</h2><p class="kr-sub">Weapon and armour enchants that are legal in kits.</p></div><div class="kr-count"><span class="ok"><b>2</b> allowed</span><span class="lim"><b>1</b> limited</span><span class="no"><b>4</b> banned</span></div></div>
+<div class="kr-grid">
+<div class="kr-row ok"><span class="kr-slot"><img src="/assets/img/embedded-c824336c.png" alt="" draggable="false"></span><span class="kr-txt"><b>Sharpness IV</b></span><span class="kr-pill"><i>&#10003;</i>Allowed</span></div>
+<div class="kr-row ok"><span class="kr-slot"><img src="/assets/img/embedded-6734e58f.png" alt="" draggable="false"></span><span class="kr-txt"><b>Protection III</b></span><span class="kr-pill"><i>&#10003;</i>Allowed</span></div>
+<div class="kr-row lim"><span class="kr-slot"><img src="/assets/img/embedded-b15f6ba8.png" alt="" draggable="false"></span><span class="kr-txt"><b>Knockback II</b><small>Allowed only for trapping</small></span><span class="kr-pill"><i>&#9670;</i>Trapping only</span></div>
+<div class="kr-row no"><span class="kr-slot"><img src="/assets/img/embedded-a543c566.png" alt="" draggable="false"></span><span class="kr-txt"><b>Fire Aspect</b></span><span class="kr-pill"><i>&#10005;</i>Banned</span></div>
+<div class="kr-row no"><span class="kr-slot"><img src="/assets/img/embedded-31543e8a.png" alt="" draggable="false"></span><span class="kr-txt"><b>Flame</b></span><span class="kr-pill"><i>&#10005;</i>Banned</span></div>
+<div class="kr-row no"><span class="kr-slot"><img src="/assets/img/embedded-ae328f1c.png" alt="" draggable="false"></span><span class="kr-txt"><b>Punch</b></span><span class="kr-pill"><i>&#10005;</i>Banned</span></div>
+<div class="kr-row no"><span class="kr-slot"><img src="/assets/img/embedded-30c8665b.png" alt="" draggable="false"></span><span class="kr-txt"><b>Lunge</b></span><span class="kr-pill"><i>&#10005;</i>Banned</span></div>
+</div></section>
+<section class="rsec glass kr-sec" id="k2"><div class="kr-head"><span class="kr-hslot"><img src="/assets/img/embedded-d8776879.png" alt="" draggable="false"></span><div class="kr-ht"><h2 class="section-title">Potion limitations</h2><p class="kr-sub">Only a short whitelist of potions may be carried.</p></div><div class="kr-count"><span class="ok"><b>5</b> allowed</span><span class="no"><b>3</b> banned</span></div></div>
+<div class="kr-grid">
+<div class="kr-row ok"><span class="kr-slot"><img src="/assets/img/embedded-1e66442e.png" alt="" draggable="false"></span><span class="kr-txt"><b>Weaving</b></span><span class="kr-pill"><i>&#10003;</i>Allowed</span></div>
+<div class="kr-row ok"><span class="kr-slot"><img src="/assets/img/embedded-4041dab8.png" alt="" draggable="false"></span><span class="kr-txt"><b>Speed Tier I</b></span><span class="kr-pill"><i>&#10003;</i>Allowed</span></div>
+<div class="kr-row ok"><span class="kr-slot"><img src="/assets/img/embedded-dac3ff1e.png" alt="" draggable="false"></span><span class="kr-txt"><b>Invisibility</b></span><span class="kr-pill"><i>&#10003;</i>Allowed</span></div>
+<div class="kr-row ok"><span class="kr-slot"><img src="/assets/img/embedded-fb1be550.png" alt="" draggable="false"></span><span class="kr-txt"><b>Instant Health</b></span><span class="kr-pill"><i>&#10003;</i>Allowed</span></div>
+<div class="kr-row ok"><span class="kr-slot"><img src="/assets/img/embedded-7eb67895.png" alt="" draggable="false"></span><span class="kr-txt"><b>Turtle Master</b></span><span class="kr-pill"><i>&#10003;</i>Allowed</span></div>
+<div class="kr-row no"><span class="kr-slot"><img src="/assets/img/embedded-e284d365.png" alt="" draggable="false"></span><span class="kr-txt"><b>Strength</b></span><span class="kr-pill"><i>&#10005;</i>Banned</span></div>
+<div class="kr-row no"><span class="kr-slot"><img src="/assets/img/embedded-2b0b9707.png" alt="" draggable="false"></span><span class="kr-txt"><b>Debuff Potions</b></span><span class="kr-pill"><i>&#10005;</i>Banned</span></div>
+<div class="kr-row no"><span class="kr-slot"><img src="/assets/img/embedded-ebe699df.png" alt="" draggable="false"></span><span class="kr-txt"><b>All Types of Tipped Arrows</b></span><span class="kr-pill"><i>&#10005;</i>Banned</span></div>
+</div><p class="kr-note"><strong>Note:</strong> All Tier II potions are banned except <strong>Instant Health II</strong>.</p></section>
+<section class="rsec glass kr-sec" id="k3"><div class="kr-head"><span class="kr-hslot"><img src="/assets/img/embedded-5d690cf6.png" alt="" draggable="false"></span><div class="kr-ht"><h2 class="section-title">Banned items &amp; strategies</h2><p class="kr-sub">Limits and bans on gear and tactics.</p></div><div class="kr-count"><span class="lim"><b>3</b> limited</span><span class="no"><b>6</b> banned</span></div></div>
+<div class="kr-grid">
+<div class="kr-row lim"><span class="kr-slot"><img src="/assets/img/embedded-1ef48aa9.png" alt="" draggable="false"></span><span class="kr-txt"><b>Totem</b><small>Allowed only through loot drop</small></span><span class="kr-pill"><i>&#9670;</i>Loot drop only</span></div>
+<div class="kr-row lim"><span class="kr-slot"><img src="/assets/img/embedded-ec02a6ec.png" alt="" draggable="false"></span><span class="kr-txt"><b>E-Gapples</b><small>Allowed, limit 2</small></span><span class="kr-pill"><i>&#9670;</i>Limit 2</span></div>
+<div class="kr-row lim"><span class="kr-slot"><img src="/assets/img/embedded-a5350734.png" alt="" draggable="false"></span><span class="kr-txt"><b>Bow</b><small>Allowed with Power IV</small></span><span class="kr-pill"><i>&#9670;</i>Power IV</span></div>
+<div class="kr-row no"><span class="kr-slot"><img src="/assets/img/embedded-3a6112b0.png" alt="" draggable="false"></span><span class="kr-txt"><b>Carting / XBow</b></span><span class="kr-pill"><i>&#10005;</i>Banned</span></div>
+<div class="kr-row no"><span class="kr-slot"><img src="/assets/img/embedded-7602a8ee.png" alt="" draggable="false"></span><span class="kr-txt"><b>Cart</b></span><span class="kr-pill"><i>&#10005;</i>Banned</span></div>
+<div class="kr-row no"><span class="kr-slot"><img src="/assets/img/embedded-6b53bc85.png" alt="" draggable="false"></span><span class="kr-txt"><b>Bucket Draining</b></span><span class="kr-pill"><i>&#10005;</i>Banned</span></div>
+<div class="kr-row no"><span class="kr-slot"><img src="/assets/img/embedded-66004c47.png" alt="" draggable="false"></span><span class="kr-txt"><b>Lava during fights</b></span><span class="kr-pill"><i>&#10005;</i>Banned</span></div>
+<div class="kr-row no"><span class="kr-slot"><img src="/assets/img/embedded-50f0454d.png" alt="" draggable="false"></span><span class="kr-txt"><b>Bed Bombing</b></span><span class="kr-pill"><i>&#10005;</i>Banned</span></div>
+<div class="kr-row no"><span class="kr-slot"><img src="/assets/img/embedded-d042bae2.png" alt="" draggable="false"></span><span class="kr-txt"><b>Enderpearls</b></span><span class="kr-pill"><i>&#10005;</i>Banned</span></div>
+</div></section>
+<section class="rsec glass kr-sec" id="k4"><div class="kr-head"><span class="kr-hslot"><img src="/assets/img/embedded-7b51939f.png" alt="" draggable="false"></span><div class="kr-ht"><h2 class="section-title">Gear &amp; kit rules</h2><p class="kr-sub">What gear a kit may include.</p></div><div class="kr-count"><span class="ok"><b>1</b> allowed</span><span class="lim"><b>2</b> limited</span><span class="no"><b>1</b> banned</span></div></div>
+<div class="kr-grid">
+<div class="kr-row ok"><span class="kr-slot"><img src="/assets/img/embedded-ddb02dd5.png" alt="" draggable="false"></span><span class="kr-txt"><b>Netherite Tools</b></span><span class="kr-pill"><i>&#10003;</i>Allowed</span></div>
+<div class="kr-row no"><span class="kr-slot"><img src="/assets/img/embedded-e3853275.png" alt="" draggable="false"></span><span class="kr-txt"><b>Netherite Gear</b><small>Netherite gear is not allowed</small></span><span class="kr-pill"><i>&#10005;</i>Banned</span></div>
+<div class="kr-row lim"><span class="kr-slot"><img src="/assets/img/embedded-db3fa74d.png" alt="" draggable="false"></span><span class="kr-txt"><b>Armor</b><small>Can only be assigned as an ability if specified by the kit</small></span><span class="kr-pill"><i>&#9670;</i>Kit only</span></div>
+<div class="kr-row lim"><span class="kr-slot"><img src="/assets/img/embedded-4a2f7f94.png" alt="" draggable="false"></span><span class="kr-txt"><b>Mace</b><small>Mace is unenchantable</small></span><span class="kr-pill"><i>&#9670;</i>No enchants</span></div>
+</div></section>
+<section class="rsec glass kr-sec" id="k5"><div class="kr-head"><span class="kr-hslot"><img src="/assets/img/embedded-d4ca38dc.png" alt="" draggable="false"></span><div class="kr-ht"><h2 class="section-title">Cooldowns</h2><p class="kr-sub">Mace cooldown rules.</p></div><div class="kr-count"><span class="ok"><b>1</b> allowed</span><span class="no"><b>1</b> banned</span></div></div>
+<div class="kr-grid">
+<div class="kr-row no"><span class="kr-slot"><img src="/assets/img/embedded-d4ca38dc.png" alt="" draggable="false"></span><span class="kr-txt"><b>Mace cooldown</b><small>3 minutes</small></span><span class="kr-pill"><i>&#10005;</i>3 min</span></div>
+<div class="kr-row ok"><span class="kr-slot"><img src="/assets/img/embedded-4a2f7f94.png" alt="" draggable="false"></span><span class="kr-txt"><b>Mace as weapon</b><small>Cooldown reduced to 30 seconds if the Mace is assigned as your weapon</small></span><span class="kr-pill"><i>&#10003;</i>30 sec</span></div>
+</div></section>
+<section class="rsec glass kr-sec" id="k6"><div class="kr-head"><span class="kr-hslot"><img src="/assets/img/embedded-5d95ff4c.png" alt="" draggable="false"></span><div class="kr-ht"><h2 class="section-title">Kit preview</h2><p class="kr-sub">What a standard kit looks like in game.</p></div></div>
+<div class="kp"><figure class="kp-fig kp-inv"><img src="/assets/img/embedded-741fdeed.webp" alt="Kit inventory preview"><figcaption>Kit inventory</figcaption></figure><figure class="kp-fig kp-tools"><img src="/assets/img/embedded-3f7a9f51.webp" alt="Kit tools and weapons"><figcaption>Tools &amp; weapons</figcaption></figure></div></section>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- CONCEPT -->
+<section class="page" id="page-concept">
+  <div class="docwrap" style="margin-top:0">
+    <header class="phead glass" id="cc-head">
+      <div class="phead-copy"><h1>Concept</h1><p class="lede">Server concepts and future game ideas for Stable SMP.</p></div>
+    </header>
+    <div class="docwrap">
+      <div class="docbody">
+        <section class="rsec glass rv" id="s-overview">
+          <h2 class="section-title">Concept</h2>
+          <p>Concept details will be added here.</p>
+        </section>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STRENGTH SMP (rebuilt: gauge, arsenal, recipes) -->
+<section class="page" id="page-cards">
+
+<div class="docwrap rk" style="margin-top:0" id="cd-root">
+  <header class="phead glass"><div class="phead-copy"><h1>Card SMP</h1><p class="lede">Collect powerful cards, perform a ritual to claim them, and use their abilities in battle. 19 cards, each with its own powers, passives and recipe.</p></div></header>
+  <div class="docwrap"><div class="docbody">
+    <section class="rsec glass rv" id="s-cards-overview">
+      <h2 class="section-title">What is Card SMP?</h2>
+      <p class="cd-lead">On Card SMP your power comes from the cards you own. Every card unlocks its own abilities: active powers with cooldowns and passives that are always on. Cards are not found, they are made. You gather the ingredients for one card, perform its ritual and claim it.</p>
+      <div class="steps cd-four">
+        <div class="step"><i>1</i><h3>19 unique cards</h3><p>From Feather and Freeze to Dragon and Netherite. Every card plays differently, so pick the ones that fit your style.</p></div>
+        <div class="step"><i>2</i><h3>Gather the recipe</h3><p>Each card has a 3×3 recipe of rare items. Some need a player head, some need items from the End or the deep ocean.</p></div>
+        <div class="step"><i>3</i><h3>Perform the ritual</h3><p>Place the ingredients and start the ritual. It takes 10 minutes to finish, then the card is yours.</p></div>
+        <div class="step"><i>4</i><h3>Use its powers</h3><p>Powers run on cooldowns shown on your action bar, and activate from your offhand by default. Passives work on their own.</p></div>
+      </div>
+      <ul class="cd-chips"><li>Ritual time <b>10 min</b></li><li>Crafts per card <b>1</b></li><li>Recipe grid <b>3×3</b></li><li>Cooldowns on <b>action bar</b></li><li>Netherite armor needs the <b>Netherite card</b></li></ul>
+      <p class="cd-note">Each card can only be crafted 1 time, so every card on the server is one of a kind. Pick any card below to see what it does and how to make it.</p>
+    </section>
+    <section class="rsec glass rv" id="s-cards-all">
+      <h2 class="section-title">All cards</h2>
+      <p class="cd-lead">Spin the wheel or switch to Show all to see every card at once. Select a card to read its powers and recipe.</p>
+      <div class="cd-bar"><div class="lb-tabs" role="tablist" aria-label="Card view"><button type="button" class="lb-tab" role="tab" id="cd-mw" aria-selected="true">Wheel</button><button type="button" class="lb-tab" role="tab" id="cd-ma" aria-selected="false">Show all</button></div><span class="cd-hint" id="cd-hint">Swipe, drag or tap a card</span></div>
+      <div><div id="cd-wheel"><button type="button" class="cd-nav" id="cd-prev" aria-label="Previous card">‹</button><button type="button" class="cd-nav" id="cd-next" aria-label="Next card">›</button></div><div id="cd-all"></div></div>
+      <div class="cd-count" id="cd-count" aria-hidden="true"></div>
+      <div id="cd-detail" aria-live="polite"></div>
+    </section>
+  </div></div>
+</div>
+<script src="/scripts/legacy/06-inline.js"></script>
+</section>
+
+<section class="page" id="page-weapons">
+
+<div class="docwrap rk" style="margin-top:0" id="wp-root">
+  <header class="phead glass"><div class="phead-copy"><h1>Stable Weapons</h1><p class="lede">Custom weapons you cannot get anywhere else. Every one has its own look, passives and abilities. Spin them around in 3D, then press F to see their powers.</p></div></header>
+  <div class="docwrap"><div class="docbody">
+    <section class="rsec glass rv" id="s-wp-get">
+      <h2 class="section-title">How to get a weapon</h2>
+      <p class="wp-lead">These weapons are not found in normal survival. You cannot craft them or loot them. The only ways to get one are events run on the server, so keep an eye on Discord and be online when something starts.</p>
+      <div class="steps wp-three">
+        <div class="step"><i>1</i><h3>Daily events</h3><p>Weapons are given out online during the daily events. Show up, take part and you could walk away with one.</p></div>
+        <div class="step"><i>2</i><h3>Custom altars</h3><p>Our custom altars guard some of the strongest weapons. Win the altar's challenge to claim what it holds.</p></div>
+        <div class="step"><i>3</i><h3>Rituals</h3><p>Special rituals can summon a weapon into the world. They only happen as server events, so there is no shortcut.</p></div>
+      </div>
+      <ul class="wp-chips"><li>Crafting <b>not possible</b></li><li>Normal survival loot <b>none</b></li><li>Ability 1 <b>F</b></li><li>Ability 2 <b>Shift + F</b></li><li>Weapons in the armory <b id="wp-total">32</b></li></ul>
+      <p class="wp-note">Some weapons grow with you. Kill players with them to unlock stronger abilities, for example the Ancient Blade gains Presence at 3 kills and Unyielding Darkness at 5.</p>
+    </section>
+    <section class="rsec glass rv" id="s-wp-armory">
+      <h2 class="section-title">The Armory</h2>
+      <p class="wp-lead">Pick a weapon from the hotbar. Drag the weapon to turn it. Press <kbd>F</kbd> or <kbd>Shift</kbd>+<kbd>F</kbd> on your keyboard, or tap the buttons on the stage, to cast its abilities.</p>
+      <div class="wp-bar"><div class="lb-tabs" role="tablist" aria-label="Weapon type" id="wp-tabs"></div><span class="wp-hint" id="wp-hint">Drag to rotate · ← → to switch</span></div>
+      <div id="wp-main">
+        <div class="wp-stage" id="wp-stage"><div class="wp-art" aria-hidden="true"><i class="a-img"></i><i class="a-tint"></i><i class="a-wash"></i><i class="a-rays"></i><i class="a-glow"></i><i class="a-vig"></i></div><div class="wp-bgt" id="wp-bgt" aria-hidden="true"></div><canvas id="wp-cv" aria-label="3D weapon preview"></canvas><canvas id="wp-fx" aria-hidden="true"></canvas><div class="wp-ab" id="wp-ab"></div><div class="wp-keys" id="wp-keys" aria-live="polite"></div><div class="wp-side wp-left" id="wp-left" aria-live="polite"></div><div class="wp-side wp-right" id="wp-right"></div></div>
+        
+      </div>
+      <div id="wp-bar" role="listbox" aria-label="Weapons"></div>
+    </section>
+  </div></div>
+</div>
+<script src="/scripts/legacy/07-inline.js"></script>
+<script src="/scripts/legacy/08-inline.js"></script>
+<script src="/scripts/legacy/09-inline.js"></script>
+
+<script src="/scripts/legacy/10-inline.js"></script>
+
+
+
+</section>
+
+<section class="page" id="page-strength">
+
+<div class="docwrap" style="margin-top:0">
+<header class="phead glass"><div class="phead-copy"><h1>Strength SMP</h1><p class="lede">Pick a weapon, build your strength score and unlock its passive and ultimate abilities.</p></div><div class="sxbot" aria-hidden="true"><div class="b3" id="sxB3"></div></div></header>
+<div class="sx" id="sx">
+  <div class="sxh">
+    <div>
+      <h2 style="margin-top:34px">How it works</h2>
+      <p class="lede">Your strength score decides what your weapon can do. Lose it and you lose your edge, so every kill and every death counts.</p>
+      <div class="sxcs"><span class="sxc">/strength<small>your score and weapon</small></span><span class="sxc">/ability<small>fire your ultimate</small></span><span class="sxc">/withdraw &lt;n&gt;<small>cash out strength tokens</small></span><span class="sxc">/strengthsmp recipes<small>in-game recipe book</small></span><span class="sxc">/strengthsmp controls<small>toggle Shift+F trigger</small></span></div>
+    </div>
+    <div class="gauge">
+            <div class="val" id="gv">0</div>
+      <div class="state" id="gs"></div>
+      <input type="range" id="gr" min="-3" max="8" value="0" aria-label="Strength score">
+      <div class="ticks" id="gt"></div>
+      <div class="zones" id="gz"><span style="background:#2a3a5c;--zc:#58a">Below 0</span><span style="background:#2f6fc0;--zc:#7ecbff">0 to +4</span><span style="background:#5cb5fc;color:#04122a;--zc:#bfe3ff">+5</span><span style="background:#b8860b;--zc:#fc3">Monarch</span></div>
+    </div>
+  </div>
+
+  <h2>The arsenal</h2>
+  <p class="sub">Twelve weapons, one for each fighter. Pick one, then land hits in the simulator to see how its ultimate charges, runs and cools down.</p>
+  <div class="rail" id="rail" role="tablist" aria-label="Weapons"></div>
+  <div class="stage" id="stage" role="tabpanel" aria-live="polite"></div>
+
+  <h2>Custom recipes</h2>
+  <p class="sub">Three crafting recipes ship with Strength SMP. Hover a slot to see the item.</p>
+  <div class="recs rc-scope" id="recs"></div>
+
+  <h2>Crown and hammer</h2>
+  <p class="sub">Two server-wide titles that change who is hunted.</p>
+  <div class="king">
+    <div class="kc"><h3>The Monarch</h3><ul><li>Starts at +5 strength and gains +1 every real day, up to +8</li><li>Wears a bound crown and glows gold</li><li>Whoever kills the Monarch takes the crown and the title</li><li>The dethroned Monarch drops to 0 strength</li><li>Admins use <span class="sxmc">/monarch random|set|clear|info</span></li></ul></div>
+    <div class="kc bh"><h3>The Ban Hammer</h3><ul><li>An unbreakable mace made from a Mace and a Dragon Egg</li><li>Anyone it kills is permanently banned</li><li>Only one can ever be crafted</li><li>Crafting it is announced to the whole server</li><li>Players with the bypass permission cannot be banned by it</li></ul></div>
+  </div>
+</div>
+</div>
+<div class="tip" id="sxTip"></div>
+<script src="/scripts/legacy/11-inline.js"></script>
+</section>
+
+<!-- RECIPES -->
+<section class="page" id="page-recipes">
+  <div class="docwrap rc-scope rcwrap" id="rc-root" style="margin-top:0">
+    <header class="phead glass">
+      <div class="phead-copy"><h1>Custom recipes</h1><p class="lede">Every custom crafting recipe on Stable. Hover or focus a slot to inspect the item.</p></div>
+      
+    </header>
+    <div class="lb-bar rc-tabbar">
+      <div class="lb-tabs" role="tablist" aria-label="Recipe type">
+        <button type="button" class="lb-tab" role="tab" id="rc-tab-std" aria-controls="rc-pane-std" aria-selected="true" data-title="Custom recipes" data-lede="Every custom crafting recipe on Stable. Hover or focus a slot to inspect the item."><img class="lb-tab-ico ico-c" src="/assets/img/embedded-29163f26.png" alt="">Recipes</button>
+        <button type="button" class="lb-tab" role="tab" id="rc-tab-charm" aria-controls="rc-pane-charm" aria-selected="false" data-title="Effect Recipes" data-lede="Crafting recipes for all 13 Infuse SMP effects. Hover or focus a slot to inspect the item."><img class="lb-tab-ico pix" src="/assets/img/embedded-562434a3.png" alt="">Effect Recipes</button>
+      </div>
+    </div>
+    <div style="height:28px"></div>
+    <div class="rc-toolbar">
+      <input id="rc-q" class="rc-search" type="search" placeholder="Search item or ingredient..." aria-label="Search recipes" autocomplete="off" spellcheck="false">
+      <label class="rc-toggle"><input id="rc-nums" type="checkbox"><span class="rc-cb"></span>Slot numbers</label>
+      <span class="rc-count" id="rc-count" aria-live="polite"></span>
+    </div>
+    <p class="rc-live" id="rc-live" role="status"></p>
+    <div id="rc-pane-std" role="tabpanel" aria-labelledby="rc-tab-std"><div class="rc-list" id="rc-list"></div></div>
+    <div id="rc-pane-charm" role="tabpanel" aria-labelledby="rc-tab-charm" hidden><div class="rc-list" id="rc-list-charm"></div></div>
+    <p class="note">Recipes are subject to change — check back if a recipe isn't working the way you expect.</p>
+  </div>
+</section>
+
+<!-- ANNOUNCEMENTS (with Events sub-tab) -->
+<section class="page" id="page-announcements">
+  <div class="docwrap" style="margin-top:0">
+    <header class="phead glass">
+      <div class="phead-copy"><h1>Announcements</h1><p class="lede">Official announcements and upcoming events, synced live from our Discord.</p></div>
+      
+    </header>
+    <div class="cta" style="margin:16px 0"><a class="btn ghost" href="/roadmap.html">Development roadmap</a></div>
+    <div class="lb-bar">
+      <div class="lb-tabs" role="tablist" aria-label="Announcements view">
+        <button type="button" class="lb-tab" role="tab" id="ann-tab-news" aria-selected="true"><img class="lb-tab-ico" src="/assets/img/embedded-b3b7a630.webp" alt="">Announcements</button>
+        <button type="button" class="lb-tab" role="tab" id="ann-tab-events" aria-selected="false"><img class="lb-tab-ico" src="/assets/img/embedded-c28db6d2.webp" alt="">Events</button>
+      </div>
+    </div>
+    <div class="dc-embed glass" id="ann-pane-news">
+      <div class="dc-block" aria-hidden="true"></div>
+      <iframe loading="lazy" src="https://e.widgetbot.io/channels/1568996207643205672/1568996208423215314" width="100%" height="720" allowtransparency="true" frameborder="0"></iframe>
+    </div>
+    <div class="dc-embed glass" id="ann-pane-events" hidden>
+      <div class="dc-block" aria-hidden="true"></div>
+      <iframe loading="lazy" src="https://e.widgetbot.io/channels/1568996207643205672/1568996208582594621" width="100%" height="720" allowtransparency="true" frameborder="0"></iframe>
+    </div>
+    <p class="note">This feed updates automatically as new messages are posted in Discord. Prefer Discord itself? <a href="https://discord.gg/rTxhsaezTA" target="_blank" rel="noopener" style="color:var(--ice-3)">Join the server</a>.</p>
+  </div>
+</section>
+<script src="/scripts/legacy/13-inline.js"></script>
+<script src="/scripts/legacy/14-inline.js"></script>
+<script src="/scripts/legacy/15-inline.js"></script>
+<section class="page" id="page-player"><div class="docwrap" style="margin-top:0"><div id="pp-root"></div></div></section>
+<section class="page" id="page-leaderboard">
+  <div class="docwrap" style="margin-top:0">
+    <header class="phead glass">
+      <div class="phead-copy"><h1>Activity</h1><p class="lede">The top 20 SMP players on Stable. Search any player, see who&rsquo;s online, and tap a name for their stats and recent fights.</p></div>
+      
+    </header>
+    <div class="lb-bar">
+      <div class="lb-tabs" role="tablist" aria-label="Leaderboard view">
+        <button type="button" class="lb-tab" role="tab" id="tab-top" aria-selected="true">Top 20</button>
+        <button type="button" class="lb-tab" role="tab" id="tab-on" aria-selected="false"><i class="odot"></i>Online <span class="ct" id="on-ct">0</span></button>
+        <button type="button" class="lb-tab" role="tab" id="tab-ev" aria-selected="false">Recent events</button>
+        <button type="button" class="lb-tab" role="tab" id="tab-teams" aria-selected="false">Teams</button>
+        <button type="button" class="lb-tab" role="tab" id="tab-joined" aria-selected="false">Joined</button>
+        <button type="button" class="lb-tab" role="tab" id="tab-pulse" aria-selected="false">Pulse</button>
+      </div>
+      <label class="lb-search"><span class="sr">Search players</span>
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.6-3.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input type="search" id="lb-q" placeholder="Search players" role="combobox" aria-expanded="false" aria-controls="lb-sug" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+        <div class="lb-sug" id="lb-sug" role="listbox" aria-label="Matching players" hidden></div>
+      </label>
+    </div>
+    <div class="lb-tabs lb-cats" id="lb-cats" role="tablist" aria-label="Leaderboard category"></div>
+    <p class="lb-meta" id="lb-meta" role="status" aria-live="polite"></p>
+    <div class="hof" id="lb-podium"></div>
+    <div class="lb-table glass" id="lb-table" role="table" aria-label="SMP rankings">
+      <div class="lb-row lb-head" role="row"><span role="columnheader">Pos</span><span role="columnheader">Player</span><span role="columnheader" class="c-k">Kills</span><span role="columnheader" class="c-d">Deaths</span><span role="columnheader">K/D</span><span role="columnheader" class="c-p">Playtime</span></div>
+      <div id="lb-rows"></div>
+      <p class="lb-empty" id="lb-empty" hidden></p>
+    </div>
+    <div class="ev glass" id="ev" hidden aria-live="polite"></div>
+    <div class="tm glass" id="tm" hidden aria-live="polite"></div>
+    <div class="jn glass" id="jn" hidden aria-live="polite"></div>
+
+<section class="lbp" id="lbp" aria-label="Server Pulse" hidden>
+  <div class="lbp-head">
+    <div><h2>Server <em>Pulse</em></h2><p>How Stable is running right now, live from the server.</p></div>
+    <div class="lbp-tools">
+      <span class="lbp-live"><i class="lbp-dot wait" id="lbp-dot"></i><span id="lbp-livetxt">Connecting&hellip;</span></span>
+    </div>
+  </div>
+  <div class="lbp-grid">
+    <div class="lbp-col">
+      <div class="lbp-card lbp-up">
+        <div class="lbp-ch"><h3>Uptime</h3><button type="button" class="lbp-pill lbp-cyc" id="lbp-cyc" aria-label="Change time window"><span id="lbp-cyct">1H</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div>
+        <div class="lbp-state" id="lbp-state">Connecting</div>
+        <div class="lbp-big"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2.5-6 4 12 2.5-6H21"/></svg><span id="lbp-clock">&mdash;</span></div>
+        <div class="lbp-usub" id="lbp-usub">Reading the server&hellip;</div>
+        <svg class="lbp-ecg" viewBox="0 0 120 34" aria-hidden="true"><path d="M0 18h26l5-12 7 24 6-12h10l4-8 5 8h31"/></svg>
+      </div>
+      <div class="lbp-card lbp-hc">
+        <h3 id="lbp-hv">Checking vitals</h3>
+        <p id="lbp-ht">Live readings from the Stable plugin.</p>
+        <button type="button" class="lbp-cta" id="lbp-cta">See who is online</button>
+      </div>
+    </div>
+    <div class="lbp-card lbp-vit">
+      <div class="lbp-ch"><h3>Vitals</h3>
+        <div class="lbp-pillset" id="lbp-filter" role="group" aria-label="Filter vitals">
+          <button type="button" class="lbp-pill" data-f="all" aria-pressed="true">All</button>
+          <button type="button" class="lbp-pill" data-f="speed" aria-pressed="false">Speed</button>
+          <button type="button" class="lbp-pill" data-f="load" aria-pressed="false">Load</button>
+        </div>
+      </div>
+      <div class="lbp-rows" id="lbp-rows"></div>
+    </div>
+    <div class="lbp-card lbp-pl">
+      <div class="lbp-ch"><h3>Players</h3>
+        <span style="display:inline-flex;gap:8px;align-items:center"><button type="button" class="lbp-pill" id="lbp-seeall" style="border:1px solid var(--p-line)">See all</button></span>
+      </div>
+      <div class="lbp-tiles" id="lbp-tiles"></div>
+    </div>
+  </div>
+  <div class="lbp-card lbp-perf">
+    <div class="lbp-ch">
+      <div><h3>Server Performance</h3><span class="lbp-sub" id="lbp-msub">Tick speed</span></div>
+      <div class="lbp-pillset" id="lbp-range" role="group" aria-label="Time window">
+        <button type="button" class="lbp-pill" data-hr="1" aria-pressed="true">1H</button>
+        <button type="button" class="lbp-pill" data-hr="6" aria-pressed="false">6H</button>
+        <button type="button" class="lbp-pill" data-hr="24" aria-pressed="false">1D</button>
+        <button type="button" class="lbp-pill" data-hr="48" aria-pressed="false">2D</button>
+      </div>
+    </div>
+    <div class="lbp-pw"><div class="lbp-plot" id="lbp-plot" tabindex="0" aria-label="Performance chart, use the arrow keys to move along it"><div class="lbp-none">Reading the server&hellip;</div></div><div class="lbp-tip" id="lbp-tip"></div></div>
+  </div>
+</section>
+
+    
+    <p class="note">Only SMP stats are tracked: kills, deaths, K/D and playtime. Tiers come from <a href="https://mctiers.com/rankings/overall" target="_blank" rel="noopener" style="color:var(--ice-3)">MCTiers</a>, <a href="https://subtiers.net/ranking/overall" target="_blank" rel="noopener" style="color:var(--ice-3)">SubTiers</a>, <a href="https://www.mcpvp.com/tiers" target="_blank" rel="noopener" style="color:var(--ice-3)">MCPVP</a> and <a href="https://pvphq.com/" target="_blank" rel="noopener" style="color:var(--ice-3)">PvPHQ</a>.</p>
+  </div>
+</section>
+<section class="page" id="page-health">
+  <div class="docwrap" style="margin-top:0">
+    <header class="phead glass">
+      <div class="phead-copy"><h1>Server Pulse</h1><p class="lede">How Stable is running right now and how it has been running: speed, memory, load, players, restarts and outages.</p></div>
+    </header>
+    <div class="glass pl-hero" id="pl-hero"><div class="pl-none">Reading the server&hellip;</div></div>
+    <div class="pl-tool">
+      <div class="pl-chipset" id="pl-range" role="group" aria-label="Time window">
+        <button type="button" class="pl-chip" data-hr="1" aria-pressed="true">1 hour</button>
+        <button type="button" class="pl-chip" data-hr="6" aria-pressed="false">6 hours</button>
+        <button type="button" class="pl-chip" data-hr="24" aria-pressed="false">1 day</button>
+        <button type="button" class="pl-chip" data-hr="48" aria-pressed="false">2 days</button>
+      </div>
+      <div class="pl-actions">
+        <span class="pl-live"><i class="pl-dot wait" id="pl-dot"></i><span id="pl-livetxt">Connecting&hellip;</span></span>
+        <button type="button" class="pl-act" id="pl-freeze">Freeze</button>
+        <button type="button" class="pl-act" id="pl-refresh">Update now</button>
+        <button type="button" class="pl-act" id="pl-csv">Download data</button>
+      </div>
+    </div>
+    <div class="glass pl-ribbon" id="pl-ribbon" hidden></div>
+    <div class="pl-stage">
+      <div class="glass pl-main">
+        <div class="pl-chipset" id="pl-chips" role="group" aria-label="Metric"></div>
+        <div class="pl-mh"><h3 id="pl-mt"></h3><span id="pl-ms"></span></div>
+        <div class="pl-plot" id="pl-plot" tabindex="0" aria-label="Metric chart, use the arrow keys to move along it"></div>
+        <div class="pl-read" id="pl-read"></div>
+      </div>
+      <div class="pl-tiles" id="pl-tiles"></div>
+    </div>
+    <div class="pl-two">
+      <div class="glass pl-card" id="pl-records"></div>
+      <div class="glass pl-card" id="pl-log"></div>
+    </div>
+    <p class="pl-note" id="pl-foot"></p>
+  </div>
+</section>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <p>Stable server guide. Rules and recipes are subject to change, so check back if you're unsure about something.</p>
+  <a href="https://discord.gg/rTxhsaezTA" target="_blank" rel="noopener">Join the Discord</a>
+</div></footer>
+
+
+
+<div class="ip-overlay" id="pf-modal" role="dialog" aria-modal="true" aria-labelledby="pf-name" hidden>
+  <div class="pf-card glass">
+    <button type="button" class="ip-x" id="pf-x" aria-label="Close">&times;</button>
+    <div class="pf-top">
+      <div class="pf-av" id="pf-av"></div><i class="pf-stars"></i><i class="pf-shoot"></i><div class="pf-model" id="pf-model" aria-hidden="true"></div>
+      <div class="pf-id">
+        <span class="pf-tag" id="pf-tag"></span>
+        <h2 id="pf-name"></h2>
+        <span class="pf-seen" id="pf-seen"></span>
+        <div class="pf-stats" id="pf-stats"></div>
+      </div>
+    </div>
+    <div class="pf-views" id="pf-views">
+      <div class="pf-v" id="pf-v-card">
+        <div class="pf-tier" id="pf-tier"></div>
+        <div class="pf-ess" id="pf-ess"></div>
+        <div class="pf-actions">
+          <a class="btn primary pf-full" id="pf-full" href="#leaderboard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>VIEW FULL STATS</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="ip-overlay" id="ip-modal" role="dialog" aria-modal="true" aria-labelledby="ip-title" hidden>
+  <div class="ip-card glass">
+    
+    <button type="button" class="ip-x" id="ip-close" aria-label="Close">&times;</button>
+    <h2 id="ip-title">Server IP</h2>
+    <p class="ip-sub">Add this address in Minecraft under Multiplayer &rarr; Add Server.</p>
+    <button type="button" class="ip-addr" id="ip-addr" aria-label="Copy server IP"><small style="display:block;margin-bottom:4px;font-size:12px;color:var(--muted)">Server IP</small><code id="ip-text"></code></button>
+    <button type="button" class="ip-addr" id="ip-addr2" aria-label="Copy second server IP" style="margin-top:10px"><small style="display:block;margin-bottom:4px;font-size:12px;color:var(--muted)">Server IP</small><code id="ip-text2"></code></button>
+    <div class="cta" style="margin-top:18px"><button type="button" class="btn primary" id="ip-copy">Copy IP</button><a class="btn ghost" href="https://discord.gg/rTxhsaezTA" target="_blank" rel="noopener">Join the Discord</a></div>
+    <p class="ip-toast" id="ip-toast" role="status" aria-live="polite"></p>
+  </div>
+</div>
+
+<div id="rc-tip" role="tooltip"></div>
+
+<script src="/scripts/legacy/16-inline.js"></script>
+<script src="/scripts/legacy/17-inline.js"></script>
+<script src="/scripts/legacy/18-inline.js"></script>
+<script src="/scripts/legacy/19-inline.js"></script>
+<script src="/scripts/legacy/20-inline.js"></script>
+<script src="/scripts/legacy/21-rq-premium-js.js"></script>
+
+<script src="/scripts/legacy/22-inline.js"></script>
+
+
+
+
+<script src="/scripts/legacy/23-inline.js"></script>
+<script src="/scripts/legacy/24-inline.js"></script>
+<script src="/scripts/legacy/25-inline.js"></script>
+
+<script src="/scripts/legacy/26-inline.js"></script>
+
+
+
+<script src="/scripts/data/videos.js"></script><script src="/scripts/video-carousel.js"></script>
+<script src="/scripts/legacy/27-rq-redesign-js.js"></script>
+<script src="/scripts/legacy/28-rq-shell-js"></script>
+
+
+
+<script src="/scripts/legacy/29-rq-noir-js"></script>
+<script src="/scripts/legacy/30-inline.js"></script>
+
+<script src="/scripts/legacy/31-lbp-js.js"></script>
+
+
+<script src="/scripts/legacy/32-rq-sit.js"></script>
+
+
+
+<!-- This work is based on "Gangnam Style" (https://sketchfab.com/3d-models/gangnam-style-baff12d8cb09455880c2a68fdc9e4a14) by Macckman (https://sketchfab.com/Macckman1) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/) -->
+
+
+<script src="/scripts/legacy/33-pf-3d.js"></script>
